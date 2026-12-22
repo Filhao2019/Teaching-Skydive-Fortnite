@@ -15,7 +15,7 @@ Do these alone in a private island. Move on when you pass. These pass marks are 
 | 9 | 1x1 box with roof | 10 in a row with no misplaced piece |
 | 10 | Wall and stairs, 5 levels | 3 in a row without falling |
 | 11 | Window, door and reset | 10 of each |
-| 12 | 90s, 5 turns | 3 in a row |
+| 12 | [90s](10-90s.md), 5 turns | 3 in a row |
 | 13 | Full routine: take damage, box, heal, reload, window shot, reset | 5 in a row |
 
 Zero Build only needs drills 1 to 6.

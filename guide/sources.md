@@ -13,3 +13,16 @@ Facts were checked on December 22, 2026 through web search summaries. The pages 
 - [Editing](https://progameguides.com/fortnite/fortnite-guides/fortnite-editing-guide/)
 - [Reboot cards](https://gamerant.com/fortnite-reboot-cards-explained/)
 - [Epic Games Terms of Service](https://legal.epicgames.com/epicgames/tos)
+
+## Advanced building (chapters 10 to 12)
+
+Also search summaries, many from older seasons. No videos were watched.
+
+- [Infinite 90s and jump fatigue](https://mygamingtutorials.com/2025/06/10/fortnite-building-tutorial-from-beginner-to-medium-level-techniques/)
+- [The 90: a comprehensive guide](https://medium.com/@RESPRiT/the-90-a-comprehensive-guide-fortnite-battle-royale-af519fe69d98)
+- [Cranking 90s](https://takeaction.parley.tv/how-to-crank-90s-in-fortnite/)
+- [High ground retakes](https://fortnitetracker.com/article/1195/5-helpful-highground-retakes-to-try-in-season)
+- [Advanced building techniques](https://fortnite3.com/guides/advanced-building-techniques)
+- [Countering ramp-overs](https://www.sportskeeda.com/fortnite/fortnite-what-someone-ramps-you-fastest-counter-explained)
+- [Piece control order](https://tapin.gg/blogs/fortnite-piece-control-guide-2026)
+- [Piece control guide](https://fortnite3.com/guides/piece-control-guide/)

@@ -11,6 +11,11 @@ Read in this order.
 7. [Healing, storm and teammates](07-survival-storm-team.md)
 8. [How to win](08-how-to-win.md)
 9. [Practice drills](09-practice-drills.md)
+10. [90s and infinite 90s](10-90s.md)
+11. [Retakes](11-retakes.md)
+12. [Piece control](12-piece-control.md)
+
+A ready-to-paste training prompt for chapters 10 to 12: [advanced building session](../prompts/advanced-building-session.md).
 
 [Sources](sources.md)
 

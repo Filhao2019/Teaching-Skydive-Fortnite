@@ -67,16 +67,9 @@ Check: turning a full circle, you see a wall on every side and a roof above. Ins
 5. Near the top, place the next wall, then the next stairs.
 6. Repeat. Keep the wall between you and their gun.
 
-## 90s (climbing fast in one spot)
+## Going further
 
-1. Start inside a box. Place stairs.
-2. Walk toward the top of the stairs, near one side.
-3. **Jump**.
-4. While in the air, turn **exactly 90°** toward the open side.
-5. Place a **wall**, then **stairs** facing the new direction.
-6. Land on the new stairs and repeat from step 2.
-
-Learn it slowly. Each turn should gain height with a wall protecting you. Placing a floor before the stairs adds protection from below once the rhythm is comfortable.
+[90s and infinite 90s](10-90s.md), [retakes](11-retakes.md) and [piece control](12-piece-control.md).
 
 ## Keeping high ground
 
