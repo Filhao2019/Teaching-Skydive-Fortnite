@@ -19,6 +19,7 @@ Two jobs. **Research** happens before a match, when there is time. **The drop** 
 2. Note the game version and map shown in the lobby, and the mode and team size the player will queue.
 3. Open `https://fortnite.gg` in the browser. Find the Battle Royale map for the **current** version. Look for layers or filters for named places, chests, floor loot, shields and vehicles. The site's layout changes, so read the page rather than assuming where things are.
 4. Check the site's map version matches the game. If it does not, tell the player.
+   - If the site refuses to load or shows a check for bots, do not try to get around it. Ask the player to open the map for you to read, or use another recent source and say that fortnite.gg was not used.
 5. Gather at least 10 candidates, including unnamed spots away from the centre. For each, record what the site shows: chest spawns, shield sources, vehicles or movement items, cover, and distance to neighbouring places.
 6. If fortnite.gg does not show something, check one other recent source and record where each fact came from. If nothing shows it, write `unknown`.
 7. Score each candidate with `references/good-drop-spot.md`.
