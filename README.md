@@ -6,7 +6,9 @@ People can read it too. It's a plain beginner-to-first-win guide.
 
 ## Start here
 
-1. **Install the settings skill** so Skydive knows your keys and sensitivity: [skills/fortnite-settings/INSTALL.md](skills/fortnite-settings/INSTALL.md).
+1. **Install the skills:**
+   - [fortnite-settings](skills/fortnite-settings/INSTALL.md): learns your keys and sensitivity.
+   - [fortnite-drop-spot](skills/fortnite-drop-spot/INSTALL.md): picks where to land and works out the drop.
 2. **Read the guide** in order: [guide/README.md](guide/README.md).
 3. **Practise** with the [drills](guide/09-practice-drills.md), moving on only when a drill's pass mark is met.
 4. **Advanced building:** paste the [training prompt](prompts/advanced-building-session.md) into a new session.
