@@ -27,7 +27,18 @@ Anyone can suggest a change with a pull request. It is added only after the main
 
 ## Training Skydive
 
+You don't train a model here: Skydive or ChatGPT reads these notes and follows them while it plays. Don't ask it to read the whole repo every session. Paste this instead:
 
+```text
+Learn to play Fortnite from https://github.com/Filhao2019/Teaching-Skydive-Fortnite
+Read guide/README.md first, then only the chapter for what we're practising today. Skip guide/sources.md.
+Use my keys from fortnite-control-profile.md (or run the fortnite-settings skill).
+At the end, write a short progress log: what passed, what failed, what to try next.
+```
+
+Next time, paste the same prompt with your last progress log, so it carries on without re-reading what it has already passed. If it can't open links, attach the chapter file instead.
+
+**Optional:** if your notes grow large, keep them in an [Obsidian](https://obsidian.md) vault (one short note per skill) or build a [Graphify](https://github.com/Graphify-Labs/graphify) knowledge graph, so the AI can look up just the part it needs. This needs an AI that can open those files, and for a repo this small the prompt above is enough.
 
 ## License
 
